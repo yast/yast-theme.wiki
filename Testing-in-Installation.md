@@ -1,5 +1,5 @@
 
-## Testing
+## Testing in SLE
 
 Here is a short description how to test your changes in a SLE installation:
 
